@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Tooling / local workspace metadata
+.agents/
+.codex/
+.hf-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large local datasets
+dataset/raw/
+dataset/sampled/
+dataset/split/
+
+# Experiment outputs
+outputs/
+demo/
+demo_download/
+
+# Archived / local-only experiment folders
+old/
+test_img/
+
+# One-off local data and generated assets
+dataset_sample_figure.png
+demo_data_info.json
+dog_samples_data.csv
+dog_samples_data.json
+quickdraw_dog_revise_data.json
